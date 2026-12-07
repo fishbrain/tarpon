@@ -33,5 +33,5 @@ Gem::Specification.new do |spec|
   spec.add_development_dependency 'rake', '~> 13.0' # rubocop:disable Gemspec/DevelopmentDependencies
   spec.add_development_dependency 'rspec', '~> 3.11' # rubocop:disable Gemspec/DevelopmentDependencies
   spec.add_development_dependency 'rubocop', '~> 1.29' # rubocop:disable Gemspec/DevelopmentDependencies
-  spec.add_development_dependency 'webmock', '~> 3.14' # rubocop:disable Gemspec/DevelopmentDependencies
+  spec.add_development_dependency 'webmock', '~> 4.0' # rubocop:disable Gemspec/DevelopmentDependencies
 end
